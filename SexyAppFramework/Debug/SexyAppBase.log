@@ -1,0 +1,109 @@
+﻿cl : command line  warning D9002: ignoring unknown option '/arch:armv8.8'
+  Board.cpp
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\SexyAppFramework\KeyCodes.h(9,14): warning C4091: 'typedef ': ignored on left of 'Sexy::KeyCode' when no variable is declared
+  (compiling source file '../Lawn/Board.cpp')
+  
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Sexy.TodLib\TodCommon.h(133,82): warning C4244: 'return': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '../Lawn/Board.cpp')
+  
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Sexy.TodLib\TodCommon.h(135,84): warning C4244: 'return': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '../Lawn/Board.cpp')
+  
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(692,21): warning C4244: '*=': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(888,3): warning C4003: not enough arguments for function-like macro invocation 'TOD_ASSERT'
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(1041,3): warning C4003: not enough arguments for function-like macro invocation 'TOD_ASSERT'
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(1105,3): warning C4003: not enough arguments for function-like macro invocation 'TOD_ASSERT'
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(1189,5): warning C4003: not enough arguments for function-like macro invocation 'TOD_ASSERT'
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(1607,21): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(1615,69): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(1615,59): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(1615,108): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(1615,98): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(1615,97): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(1615,79): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(1667,29): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(1668,29): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(1670,77): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(1670,69): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(1854,68): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(1854,44): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(1860,33): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(2171,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(2171,24): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(2176,31): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(2176,24): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(2363,23): warning C4003: not enough arguments for function-like macro invocation 'TOD_ASSERT'
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(3791,78): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(3791,60): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(3791,57): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(3791,54): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(4094,3): warning C4003: not enough arguments for function-like macro invocation 'TOD_ASSERT'
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(4209,60): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(4209,54): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(4293,19): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(4294,67): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(4294,50): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(4294,36): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(4294,33): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(4302,48): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(4302,36): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(4302,22): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(4302,19): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(4443,56): warning C4244: 'argument': conversion from 'float' to '_T', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(4443,56): warning C4244:         with
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(4443,56): warning C4244:         [
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(4443,56): warning C4244:             _T=int
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(4443,56): warning C4244:         ]
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(4443,36): warning C4244: 'argument': conversion from 'float' to '_T', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(4443,36): warning C4244:         with
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(4443,36): warning C4244:         [
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(4443,36): warning C4244:             _T=int
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(4443,36): warning C4244:         ]
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(4614,3): warning C4003: not enough arguments for function-like macro invocation 'TOD_ASSERT'
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(5159,96): warning C4244: '+=': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(5644,58): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(5677,17): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(5678,17): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(5720,57): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(5839,16): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(5840,16): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(5841,29): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(5841,22): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(5949,68): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(5949,42): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(6172,21): warning C4003: not enough arguments for function-like macro invocation 'TOD_ASSERT'
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(6526,97): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(6789,4): warning C4003: not enough arguments for function-like macro invocation 'TOD_ASSERT'
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(7037,90): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(7037,56): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(7041,90): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(7041,56): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(7045,90): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(7045,56): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(7383,3): warning C4003: not enough arguments for function-like macro invocation 'TOD_ASSERT'
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(7607,18): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(7707,16): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(7709,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(7711,18): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(7712,18): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(7714,18): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(7716,22): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(7717,26): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(7729,38): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(7729,31): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(7733,44): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(7733,38): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(7828,23): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(9235,2): warning C4003: not enough arguments for function-like macro invocation 'TOD_ASSERT'
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(9419,21): warning C4244: 'return': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(9963,15): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(9964,15): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(10110,2): warning C4003: not enough arguments for function-like macro invocation 'TOD_ASSERT'
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(10199,2): warning C4003: not enough arguments for function-like macro invocation 'TOD_ASSERT'
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(10263,2): warning C4003: not enough arguments for function-like macro invocation 'TOD_ASSERT'
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(9236,1): warning C4715: 'Board::LeftFogColumn': not all control paths return a value
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(10111,1): warning C4715: 'Board::GetNumWavesPerSurvivalStage': not all control paths return a value
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(10200,1): warning C4715: 'Board::CanUseGameObject': not all control paths return a value
+C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Lawn\Board.cpp(2365,1): warning C4715: 'Board::GetTopPlantAt': not all control paths return a value
+Board.obj : warning LNK4075: ignoring '/EDITANDCONTINUE' due to '/SAFESEH' specification
+  SexyAppBase.vcxproj -> C:\Users\t12hiago\Downloads\Stable Decompile\Stable Decompile\Debug\LawnProject.exe
